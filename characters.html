@@ -1,0 +1,62 @@
+
+<html>
+<head>
+    <title>Киноны дүрүүд</title>
+    <style>
+        body { font-family: Arial; background-color: #f5e6ca; }
+        .container {
+            display: grid;
+            grid-template-columns: 300px 1fr 1fr 1fr;
+            grid-template-rows: 50px 300px 150px 50px;
+            grid-template-areas:
+            "nav header header header"
+            "sidebar content content content"
+            "sidebar card1 card2 card3"
+            "footer footer footer footer";
+            gap: 5px;
+            background-color: black;
+            padding: 10px;
+            color: white;
+        }
+        .nav { grid-area: nav; }
+        .header { grid-area: header; }
+        .sidebar { grid-area: sidebar; }
+        .content { grid-area: content; }
+        .card1 { grid-area: card1; }
+        .card2 { grid-area: card2; }
+        .card3 { grid-area: card3; }
+        .footer { grid-area: footer; }
+        .container div { background-color: #a66b3f; padding: 10px; }
+        a { color: white; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="nav">RATATOUILLE</div>
+    <div class="header"><h1>Киноны дүрүүд</h1></div>
+    <div class="sidebar">
+        <a href="index.html">Нүүр</a><br>
+        <a href="characters.html">Дүрүүд</a><br>
+        <a href="income.html">Ашиг орлого</a><br>
+        <a href="facts.html">Хөгжилтэй баримт</a>
+    </div>
+    <div class="content">
+        <h2>Реми</h2>
+        <p>Реми бол хоол хийх авьяастай, тогооч болох мөрөөдөлтэй харх юм.</p>
+    </div>
+    <div class="card1">
+        <h3>Лингуини</h3>
+        <p>Ремитэй хамтран ажилладаг залуу.</p>
+    </div>
+    <div class="card2">
+        <h3>Колетт</h3>
+        <p>Чадварлаг эмэгтэй тогооч.</p>
+    </div>
+    <div class="card3">
+        <h3>Антон Эго</h3>
+        <p>Алдартай хоолны шүүмжлэгч.</p>
+    </div>
+    <div class="footer">Ratatouille © 2026</div>
+</div>
+</body>
+</html>
